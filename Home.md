@@ -36,7 +36,13 @@ Funktion syntaksi
 * erotin: erikoismerkki, joka tulee mittaustulosten väliin
 * jakaja: kokonaisluku, jolla varmisteena toimiva jakojäännös lasketaan
 
-Funktio palauttaa arvolistan, virhekoodin ja virhelimoituksen
+Funktio palauttaa arvolistan, virhekoodin ja virheilmoituksen
+
+| Koodi | Virheilmoitus | Syy |
+|---|---|---|
+0 | Data OK | Sanoma purettu onnistuneesti
+1 | Alkumerkki puuttuu | Viestiä ei ole luettu alusta asti
+
 
 Funktion toiminta
 
