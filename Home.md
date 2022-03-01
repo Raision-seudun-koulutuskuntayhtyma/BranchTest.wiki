@@ -42,6 +42,9 @@ Funktio palauttaa arvolistan, virhekoodin ja virheilmoituksen
 |---|---|---|
 0 | Data OK | Sanoma purettu onnistuneesti
 1 | Alkumerkki puuttuu | Viestiä ei ole luettu alusta asti
+2 | Loppumerkki puuttuu | Viestiä ei ole luettu loppuun asti
+3 | Sanoma ei sisällä tarvittavaa dataa, viestissä ainoastaan varmiste | Data, varmistussumma tai erotin puuttuu
+4 | Sanoma vahingoittunut, varmistussumma ei täsmää | Sanoma sisältö muuttunut siirron aikana
 
 
 Funktion toiminta
