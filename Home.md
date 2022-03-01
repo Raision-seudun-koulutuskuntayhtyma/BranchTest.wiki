@@ -45,6 +45,10 @@ Funktion toiminta
 Esimerkki funktion käytöstä
 
 ```python
+ purettu_sanoma = pura_sanoma(sanoma, '<', '>', '|', 127)
+ print(purettu_sanoma)
 
+[['3000', '4000', '5000', '0'], 0, 'Data OK']
+```
 
 ```
